@@ -1,0 +1,12 @@
+.error-text {
+  background-color: #ffecec;   /* light red background */
+  color: #d93025;              /* dark red text */
+  padding: 8px 12px;
+  border-left: 4px solid #d93025; /* accent bar */
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}

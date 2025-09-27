@@ -1,0 +1,8 @@
+/* make input wider on the right */
+.form-control.pr-5 {
+  padding-right: 12.5rem; /* adjust as needed */
+}
+
+.react-datepicker-popper {
+  z-index: 9999 !important;
+}
